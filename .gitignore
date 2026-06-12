@@ -1,0 +1,31 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Runtime
+.cache/
+.tmp/
+*.tmp
+
+# Data (user-generated)
+data/
+.env
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+.tmp_*
